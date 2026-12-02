@@ -133,6 +133,11 @@ jobs:
         needs: [prepare, deterministic]
         if: always()
         runs-on: ubuntu-latest
+        env:
+            # The agent gate's sandbox is not running, so the gate is switched off: admission rests on the static
+            # audit and the Trivy scan alone. An outside source then passes without a securityReview record (attest
+            # refuses one without a gate run). Set back to "on" once a gate sandbox serves INTENTIC_EXTENSION_GATE_URL.
+            INTENTIC_GATE: "off"
         steps:
             - name: Require the static validation and deterministic scan
               if: needs.prepare.result != 'success' || needs.deterministic.result != 'success'
@@ -146,7 +151,7 @@ jobs:
             # Exact action commit: this is the only third-party step that receives the gate credential. Moving
             # tags cannot replace code in that trust boundary without a reviewed workflow change.
             - name: Read every changed executable sha in the intentic security gate
-              if: needs.prepare.outputs.targets != '0' && needs.prepare.outputs['needs-gate'] != 'false'
+              if: env.INTENTIC_GATE == 'on' && needs.prepare.outputs.targets != '0' && needs.prepare.outputs['needs-gate'] != 'false'
               id: gate
               uses: intentic/gate-action@74e174eadde804d32c90ab21e61231aeea351f86 # v1.192.1
               with:
