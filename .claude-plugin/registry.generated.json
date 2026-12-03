@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2026-12-01T21:04:28.492Z",
+    "scannedAt": "2026-12-03T02:16:36.633Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -125,7 +125,7 @@
         {
             "name": "intentic.maintenance",
             "stars": 0,
-            "pushedAt": "2026-11-26T21:09:32Z",
+            "pushedAt": "2026-12-02T15:00:26Z",
             "checks": {
                 "sha": "39175f9c992f7831bed7e1dc59d19d9f3372ea18",
                 "manifest": "ok",
