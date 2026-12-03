@@ -338,6 +338,33 @@
             }
         },
         {
+            "name": "intentic.prawo",
+            "description": "Polish acts from the Sejm's ELI API and court rulings from SAOS, as an agent CLI with citations and an offline cache",
+            "version": "1.0.0",
+            "kind": "extension",
+            "trust": "listed",
+            "securityReview": {
+                "sha": "1e9f396537324a2f61a0a8738471882b481fb1cc",
+                "url": "https://github.com/intentic/extension-prawo.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-11-24T13:44:05.671Z",
+                "runId": "45406365511",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "45406365511"
+                }
+            },
+            "icon": "book",
+            "source": {
+                "source": "github",
+                "repo": "intentic/extension-prawo",
+                "sha": "1e9f396537324a2f61a0a8738471882b481fb1cc"
+            }
+        },
+        {
             "name": "intentic.e-urzad",
             "description": "e-Urząd: EZD RP cases and documents, e-Doręczenia deliveries and proofs, and electronic-signature verification for Polish public offices, as an agent CLI, per-card MCP tools and a rail view",
             "version": "1.0.0",
