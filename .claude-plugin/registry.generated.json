@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2026-12-04T04:16:48.355Z",
+    "scannedAt": "2026-12-05T11:57:16.877Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -37,7 +37,7 @@
         {
             "name": "intentic.documentation",
             "stars": 0,
-            "pushedAt": "2026-11-26T10:21:49Z",
+            "pushedAt": "2026-12-04T10:26:06Z",
             "checks": {
                 "sha": "2bced8fb07dda80f9630678aa246f10b7ec4c3ac",
                 "manifest": "ok",
@@ -70,7 +70,7 @@
         {
             "name": "intentic.example",
             "stars": 1,
-            "pushedAt": "2026-12-03T20:24:07Z",
+            "pushedAt": "2026-12-04T19:26:18Z",
             "checks": {
                 "sha": "dbd1433f0913a490f1258fc7551453e56a241b13",
                 "manifest": "ok",
