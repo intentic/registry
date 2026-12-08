@@ -390,6 +390,19 @@
                 "repo": "intentic/extension-e-urzad",
                 "sha": "8ed58cf0cfa230e4301382007866e10101d66fa9"
             }
+        },
+        {
+            "name": "intentic.windows-apps",
+            "kind": "extension",
+            "trust": "listed",
+            "description": "Windows apps and games where there is no Windows underneath: Wine prefixes per app, Proton through umu-launcher, and a Windows VM with D3D11 on the host GPU",
+            "version": "0.1.0",
+            "icon": "box",
+            "source": {
+                "source": "github",
+                "repo": "intentic/extension-windows-apps",
+                "sha": "63b313539d53804f12f7fee0f51bf0ac296b99c6"
+            }
         }
     ]
 }
