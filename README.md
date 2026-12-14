@@ -26,6 +26,7 @@ flowchart LR
 2. Install a registry GitHub App with Contents and Pull requests read/write. Put its id in `REGISTRY_APP_ID` and its private key in `REGISTRY_APP_PRIVATE_KEY`.
 3. Create the gate sandbox with `sandboxes create registry-gate --definition .intentic/registry-gate.sandbox.toml`, connect its model, and store the URL of its `extension-security-gate` workflow as `INTENTIC_EXTENSION_GATE_URL`.
 4. Make `extension admission / admission` a required check on the default branch and require branches to be up to date. Only the registry App may bypass it, for the nightly facts refresh.
+5. On a public repository, add an organization Actions policy (Settings → Actions → Policies) targeting this repository whose allowed events include `pull_request_target`. GitHub blocks that event on public repositories by default, and without the policy every admission run ends in `startup_failure` with no jobs and no error message.
 
 ## Key files
 
