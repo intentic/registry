@@ -1,0 +1,69 @@
+name: bump
+
+# First-party extensions (sources under github.com/intentic/) follow the head of their repository's default branch with
+# nobody opening or merging a pull request. Each moved head gets one `bump/<extension>` pull request, the same shape a
+# person would open; admission scans the new sha and records its review on that branch, and this workflow merges it
+# once that `admission` check passed. Outside sources are never touched: they still go through a person.
+#
+# Hourly, and again whenever an admission run ends, so an admitted bump merges minutes after its check rather than
+# within the hour. A merge leaves the other open bumps behind; the script brings them up to date one at a time.
+# The decisions are in .github/scripts/bump-first-party.mjs.
+on:
+    schedule:
+        - cron: "41 * * * *"
+    workflow_run:
+        workflows: ["extension admission"]
+        types: [completed]
+    workflow_dispatch:
+        inputs:
+            dry-run:
+                description: Report what would be opened, updated and merged, and change nothing
+                type: boolean
+                default: false
+
+# Reads go through the workflow token; writes through the registry App's, minted below.
+permissions:
+    contents: read
+    pull-requests: read
+    checks: read
+
+concurrency:
+    group: bump
+    cancel-in-progress: false
+
+jobs:
+    bump:
+        # An admission run on anything but a bump has nothing for this workflow to merge.
+        if: github.event_name != 'workflow_run' || startsWith(github.event.workflow_run.head_branch, 'bump/')
+        runs-on: ubuntu-latest
+        steps:
+            # App-created commits and pull requests trigger the protected admission workflow; GITHUB_TOKEN-created
+            # events deliberately do not. The App is also a bypass actor on the default branch, so its merge skips the
+            # required check: the script verifies the `admission` check and the review itself before merging.
+            - name: Mint the registry bot token
+              id: registry-token
+              uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2.2.2
+              with:
+                  app-id: ${{ vars.REGISTRY_APP_ID }}
+                  private-key: ${{ secrets.REGISTRY_APP_PRIVATE_KEY }}
+                  permission-contents: write
+                  permission-pull-requests: write
+
+            # The default branch's own script, never a pull request's: a workflow_run job runs with the App's secret.
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  ref: ${{ github.event.repository.default_branch }}
+                  persist-credentials: false
+            - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+              with:
+                  node-version: "22"
+
+            - name: Test the merge gate
+              run: node --test .github/scripts/bump-first-party.test.mjs
+
+            - name: Open, update and merge first-party bumps
+              env:
+                  READ_TOKEN: ${{ github.token }}
+                  WRITE_TOKEN: ${{ steps.registry-token.outputs.token }}
+                  DRY_RUN: ${{ inputs.dry-run && '1' || '' }}
+              run: node .github/scripts/bump-first-party.mjs
