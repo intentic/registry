@@ -291,24 +291,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "9640ca7af676ceb0208f9b0103bd217568f734b7",
+                "sha": "0683b85ac11a725102ac836be90256a6ed1aa27b",
                 "url": "https://github.com/intentic/extension-maintenance.git",
                 "policy": "intentic-internal-deterministic-v1",
                 "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-17T01:37:56.162Z",
-                "runId": "49952189081",
+                "reviewedAt": "2026-12-20T16:20:48.832Z",
+                "runId": "50649366164",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "49952189081"
+                    "runId": "50649366164"
                 }
             },
             "icon": "wrench",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-maintenance",
-                "sha": "9640ca7af676ceb0208f9b0103bd217568f734b7"
+                "sha": "0683b85ac11a725102ac836be90256a6ed1aa27b"
             }
         },
         {
