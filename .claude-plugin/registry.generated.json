@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2026-12-19T09:13:05.729Z",
+    "scannedAt": "2026-12-20T09:22:50.819Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -26,9 +26,9 @@
         {
             "name": "intentic.deployments",
             "stars": 0,
-            "pushedAt": "2026-12-16T18:24:47Z",
+            "pushedAt": "2026-12-19T23:03:09Z",
             "checks": {
-                "sha": "d02ac61df29a8b3f3cd12e22b2efc8bdcce68ce1",
+                "sha": "d7c276c811ab1e9c83a838c9c87ee87370e38fc2",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.53.0"
@@ -103,7 +103,7 @@
         {
             "name": "intentic.issues",
             "stars": 0,
-            "pushedAt": "2026-12-16T11:36:29Z",
+            "pushedAt": "2026-12-19T23:03:11Z",
             "checks": {
                 "sha": "79708fd2fea8d1875b2e6917e8bbec6cdcf19ac9",
                 "manifest": "ok",
