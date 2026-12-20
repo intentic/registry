@@ -142,8 +142,13 @@ export const bumpProblems = (base, head, name) => {
 
 // ---- GitHub -------------------------------------------------------------------------------------------------------
 
+// What a write pinned to a head sha answers when the branch moved since it was read (admission pushing its review, a
+// person pushing): the pull request is not broken, it is read again on the next pass.
+export const MOVED = Symbol("moved");
+const headMoved = (status, text) => (status === 409 || status === 422) && /head (sha|ref|branch)/iu.test(text);
+
 const client = (apiUrl, token) => {
-    const call = async (method, path, { body, accept, missing } = {}) => {
+    const call = async (method, path, { body, accept, missing, moved } = {}) => {
         const response = await fetch(`${apiUrl}/${path}`, {
             method,
             headers: {
@@ -158,7 +163,11 @@ const client = (apiUrl, token) => {
             return undefined;
         }
         if (!response.ok) {
-            throw new Error(`${method} ${path} answered ${response.status}: ${(await response.text()).slice(0, 500)}`);
+            const text = await response.text();
+            if (moved && headMoved(response.status, text)) {
+                return MOVED;
+            }
+            throw new Error(`${method} ${path} answered ${response.status}: ${text.slice(0, 500)}`);
         }
         if (response.status === 204) {
             return undefined;
@@ -167,7 +176,7 @@ const client = (apiUrl, token) => {
     };
     return {
         get: (path, options) => call("GET", path, options),
-        send: (method, path, body) => call(method, path, { body }),
+        send: (method, path, body, options) => call(method, path, { ...options, body }),
     };
 };
 
@@ -229,8 +238,17 @@ export const run = async (env = process.env) => {
                 return;
             }
             updated = true;
-            say(`- ${at}: behind ${defaultBranch}; ${dry ? "would be brought" : "brought"} up to date, admission runs again`);
-            await write?.send("PUT", `repos/${repository}/pulls/${pull.number}/update-branch`, { expected_head_sha: pull.head.sha });
+            const result = await write?.send(
+                "PUT",
+                `repos/${repository}/pulls/${pull.number}/update-branch`,
+                { expected_head_sha: pull.head.sha },
+                { moved: true },
+            );
+            say(
+                result === MOVED
+                    ? `- ${at}: behind ${defaultBranch}, but its branch moved while being brought up to date; next pass`
+                    : `- ${at}: behind ${defaultBranch}; ${dry ? "would be brought" : "brought"} up to date, admission runs again`,
+            );
             return;
         }
         const proposed = await fileAt(pull.head.sha);
@@ -253,13 +271,22 @@ export const run = async (env = process.env) => {
             say(`- ${at}: waiting for admission (${admission === undefined ? "not started" : (admission.conclusion ?? admission.status)})`);
             return;
         }
+        const merged = await write?.send(
+            "PUT",
+            `repos/${repository}/pulls/${pull.number}/merge`,
+            {
+                merge_method: "squash",
+                sha: pull.head.sha,
+                commit_title: `${pull.title} (#${pull.number})`,
+                commit_message: "",
+            },
+            { moved: true },
+        );
+        if (merged === MOVED) {
+            say(`- ${at}: admitted at ${entry.source.sha.slice(0, 7)}, but its branch moved before the merge; next pass`);
+            return;
+        }
         say(`- ${at}: admitted at ${entry.source.sha.slice(0, 7)}, ${dry ? "would be merged" : "merged"}`);
-        await write?.send("PUT", `repos/${repository}/pulls/${pull.number}/merge`, {
-            merge_method: "squash",
-            sha: pull.head.sha,
-            commit_title: `${pull.title} (#${pull.number})`,
-            commit_message: "",
-        });
         await write?.send("DELETE", `repos/${repository}/git/refs/heads/${pull.head.ref}`);
     };
     for (const pull of await openBumps()) {
