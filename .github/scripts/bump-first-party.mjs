@@ -356,6 +356,11 @@ export const run = async (env = process.env) => {
             tree: [{ path: FILE, mode: "100644", type: "blob", content: serialize(withPin(file, name, head)) }],
         });
         const commit = await write.send("POST", `repos/${repository}/git/commits`, { message: title, tree: tree.sha, parents: [mainSha] });
+        // Renamed before its branch moves, never after: the rename starts an admission run too, on the head it saw, and
+        // admission keeps only the newest run. Renamed last, it cancels the new head's scan and repeats the old one's.
+        if (existing !== undefined) {
+            await write.send("PATCH", `repos/${repository}/pulls/${existing.number}`, { title });
+        }
         const ref = await read.get(`repos/${repository}/git/ref/heads/${branch}`, { missing: true });
         if (ref === undefined) {
             await write.send("POST", `repos/${repository}/git/refs`, { ref: `refs/heads/${branch}`, sha: commit.sha });
@@ -373,8 +378,6 @@ export const run = async (env = process.env) => {
                     "Opened by `bump.yml`. Admission scans the new sha and records its review on this branch; the same workflow then merges it. Close it to keep this sha out: the next upstream commit opens a new one.",
                 ].join("\n"),
             });
-        } else {
-            await write.send("PATCH", `repos/${repository}/pulls/${existing.number}`, { title });
         }
     };
     for (const entry of file.plugins.filter(isFirstParty)) {

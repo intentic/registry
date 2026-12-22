@@ -1,7 +1,7 @@
 // node --test .github/scripts/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bumpProblems, hasCurrentReview, isFirstParty, serialize, withPin } from "./bump-first-party.mjs";
+import { bumpProblems, hasCurrentReview, isFirstParty, run, serialize, withPin } from "./bump-first-party.mjs";
 
 const OLD = "1".repeat(40);
 const NEW = "2".repeat(40);
@@ -135,4 +135,41 @@ test("a duplicated name is refused", () => {
     const head = admitted(base);
     head.plugins.push(head.plugins[0]);
     assert.match(bumpProblems(base, head, "intentic.demo").join(), /twice/u);
+});
+
+test("an open bump is renamed before its branch moves, so the last admission run scans the new head", async (t) => {
+    const HEAD = "3".repeat(40);
+    const pull = { number: 7, title: "old", head: { ref: "bump/intentic.demo", sha: "4".repeat(40), repo: { full_name: "intentic/registry" } } };
+    const base = registry(entry(OLD));
+    const answers = [
+        [/^repos\/intentic\/registry$/u, { default_branch: "main" }],
+        [/^repos\/intentic\/extension-demo$/u, { default_branch: "main" }],
+        [/\/pulls\?state=open/u, [pull]],
+        [/\/contents\/.*ref=4+$/u, opened(base)],
+        [/\/contents\//u, base],
+        [/registry\/compare\//u, { behind_by: 0 }],
+        [/extension-demo\/compare\//u, { ahead_by: 1 }],
+        [/registry\/commits\/main$/u, "5".repeat(40)],
+        [/extension-demo\/commits\/main$/u, HEAD],
+        [/\/check-runs/u, { check_runs: [] }],
+        [/\/git\/commits\//u, { tree: { sha: "6".repeat(40) } }],
+        [/\/git\/ref\/heads\//u, {}],
+    ];
+    const writes = [];
+    t.mock.method(console, "log", () => {});
+    t.mock.method(globalThis, "fetch", async (url, { method }) => {
+        const path = url.replace("https://api.test/", "");
+        if (method !== "GET") {
+            writes.push(`${method} ${path}`);
+            return Response.json({ sha: "7".repeat(40) });
+        }
+        const answer = answers.find(([pattern]) => pattern.test(path));
+        assert.ok(answer, `unexpected read of ${path}`);
+        return typeof answer[1] === "string" ? new Response(answer[1]) : Response.json(answer[1]);
+    });
+    await run({ GITHUB_REPOSITORY: "intentic/registry", GITHUB_API_URL: "https://api.test", READ_TOKEN: "r", WRITE_TOKEN: "w" });
+    assert.deepEqual(
+        writes.filter((write) => write.startsWith("PATCH")),
+        ["PATCH repos/intentic/registry/pulls/7", "PATCH repos/intentic/registry/git/refs/heads/bump/intentic.demo"],
+    );
 });
