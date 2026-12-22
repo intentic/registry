@@ -8,24 +8,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "da19399dd020ce3b087de5273df5003c6cd903c5",
+                "sha": "1d3778bcd4523d77ddbad3d43e9723fe1f1bc871",
                 "url": "https://github.com/intentic/extension-acceptance.git",
-                "policy": "intentic-extension-security-v1",
-                "reviewer": "intentic-agent-gate",
-                "reviewedAt": "2026-10-01T23:32:02.586Z",
-                "runId": "82b36762",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-22T19:39:19.346Z",
+                "runId": "51151267737",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "36941104947"
+                    "runId": "51151267737"
                 }
             },
             "icon": "list-check",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-acceptance",
-                "sha": "da19399dd020ce3b087de5273df5003c6cd903c5"
+                "sha": "1d3778bcd4523d77ddbad3d43e9723fe1f1bc871"
             }
         },
         {
@@ -62,24 +62,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "499c1a05c58b1e537fa220589d9391c934f62e7f",
+                "sha": "b24dfab60a27f8d328da42292106b6d0c55ba966",
                 "url": "https://github.com/intentic/extension-deployments.git",
                 "policy": "intentic-internal-deterministic-v1",
                 "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-22T12:06:14.510Z",
-                "runId": "51052888807",
+                "reviewedAt": "2026-12-22T19:38:49.263Z",
+                "runId": "51151286548",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "51052888807"
+                    "runId": "51151286548"
                 }
             },
             "icon": "box",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-deployments",
-                "sha": "499c1a05c58b1e537fa220589d9391c934f62e7f"
+                "sha": "b24dfab60a27f8d328da42292106b6d0c55ba966"
             }
         },
         {
@@ -143,24 +143,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "dbd1433f0913a490f1258fc7551453e56a241b13",
+                "sha": "9642ab270743b851fceaf173290417a263be9810",
                 "url": "https://github.com/intentic/extension-example.git",
-                "policy": "intentic-extension-security-v1",
-                "reviewer": "intentic-agent-gate",
-                "reviewedAt": "2026-10-02T00:07:29.613Z",
-                "runId": "f412ebf8",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-22T19:39:09.317Z",
+                "runId": "51151305514",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "36944274642"
+                    "runId": "51151305514"
                 }
             },
             "icon": "sparkles",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-example",
-                "sha": "dbd1433f0913a490f1258fc7551453e56a241b13"
+                "sha": "9642ab270743b851fceaf173290417a263be9810"
             }
         },
         {
