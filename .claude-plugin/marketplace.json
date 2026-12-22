@@ -143,24 +143,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "dbd1433f0913a490f1258fc7551453e56a241b13",
+                "sha": "9642ab270743b851fceaf173290417a263be9810",
                 "url": "https://github.com/intentic/extension-example.git",
-                "policy": "intentic-extension-security-v1",
-                "reviewer": "intentic-agent-gate",
-                "reviewedAt": "2026-10-02T00:07:29.613Z",
-                "runId": "f412ebf8",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-22T19:39:09.317Z",
+                "runId": "51151305514",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "36944274642"
+                    "runId": "51151305514"
                 }
             },
             "icon": "sparkles",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-example",
-                "sha": "dbd1433f0913a490f1258fc7551453e56a241b13"
+                "sha": "9642ab270743b851fceaf173290417a263be9810"
             }
         },
         {
@@ -224,24 +224,24 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "79708fd2fea8d1875b2e6917e8bbec6cdcf19ac9",
+                "sha": "a124b85b07f1dbde6c234b56d23a9130536be9b7",
                 "url": "https://github.com/intentic/extension-issues.git",
-                "policy": "intentic-extension-security-v1",
-                "reviewer": "intentic-agent-gate",
-                "reviewedAt": "2026-10-01T23:44:08.506Z",
-                "runId": "2ea57b6f",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-22T19:39:33.787Z",
+                "runId": "51151325385",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "36941159240"
+                    "runId": "51151325385"
                 }
             },
             "icon": "exclamation-triangle",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-issues",
-                "sha": "79708fd2fea8d1875b2e6917e8bbec6cdcf19ac9"
+                "sha": "a124b85b07f1dbde6c234b56d23a9130536be9b7"
             }
         },
         {
@@ -250,11 +250,25 @@
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
+            "securityReview": {
+                "sha": "91c50b863bf18952bbc684731f36834268beb65f",
+                "url": "https://github.com/intentic/extension-knowledge.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-22T19:42:29.134Z",
+                "runId": "51151341213",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "51151341213"
+                }
+            },
             "icon": "sitemap",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-knowledge",
-                "sha": "3599cf7cc657bad86e5cf4b9f9d363e61c8f444b"
+                "sha": "91c50b863bf18952bbc684731f36834268beb65f"
             }
         },
         {
