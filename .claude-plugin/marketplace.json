@@ -3,7 +3,8 @@
     "plugins": [
         {
             "name": "intentic.acceptance",
-            "description": "Acceptance, user stories and their acceptance criteria, walked through the running app by agents driving real browsers",
+            "description": "User stories, checked by agents clicking through your app",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -30,7 +31,8 @@
         },
         {
             "name": "intentic.contact-sheet",
-            "description": "Any folder of photos in the workspace tree, as a contact sheet you can look at instead of a list of filenames",
+            "description": "See any folder of photos as a contact sheet",
+            "category": "workspace",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -57,7 +59,8 @@
         },
         {
             "name": "intentic.deployments",
-            "description": "Deployments — container health, incidents and one-click redeploys over a connected Komodo, as a first-party intentic extension",
+            "description": "Container health, incidents and one-click deploys",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -84,7 +87,8 @@
         },
         {
             "name": "intentic.documentation",
-            "description": "Documentation, AI-generated, human-reviewed orientation docs for every repository and package, as a first-party intentic extension",
+            "description": "Docs for every repository, written by AI, reviewed by you",
+            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -111,7 +115,8 @@
         },
         {
             "name": "intentic.everyday-viewers",
-            "description": "File viewers for the formats a workspace collects that aren't source code — calendars, spreadsheets, GPS tracks, subtitles and fonts",
+            "description": "Open calendars, spreadsheets, GPS tracks, subtitles and fonts",
+            "category": "workspace",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -138,7 +143,7 @@
         },
         {
             "name": "intentic.example",
-            "description": "The reference intentic extension — one contribution of every kind, built the way the docs say to build one.",
+            "description": "One contribution of every kind, for extension authors",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -165,7 +170,8 @@
         },
         {
             "name": "intentic.feeds",
-            "description": "Watch RSS and Atom feeds and wake an automation when one publishes — an intentic extension contributing a realtime trigger source",
+            "description": "Wake an automation when an RSS or Atom feed publishes",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -192,7 +198,8 @@
         },
         {
             "name": "intentic.homelab",
-            "description": "Capability cards for the servers people run at home — Home Assistant, Paperless-ngx, Jellyfin, Immich",
+            "description": "Home Assistant, Paperless-ngx, Jellyfin and Immich",
+            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -219,7 +226,8 @@
         },
         {
             "name": "intentic.issues",
-            "description": "Issues — the inbox of bugs your users reported, as a first-party intentic extension",
+            "description": "An inbox for the bugs your users report",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -246,7 +254,8 @@
         },
         {
             "name": "intentic.knowledge",
-            "description": "Knowledge, a markdown folder that is also a typed graph: the owner's notes, entities and relationships, browsable here and queryable by the agent",
+            "description": "Your notes as a graph you browse and agents query",
+            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -273,7 +282,8 @@
         },
         {
             "name": "intentic.logs",
-            "description": "The sandbox debug log surface as a standalone intentic extension — terminal captures, run logs and the daemon log",
+            "description": "Terminal captures, run logs and the daemon's own log",
+            "category": "sandbox",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -300,7 +310,8 @@
         },
         {
             "name": "intentic.maintenance",
-            "description": "Maintenance, the chore book as a first-class surface: what routine upkeep each repository is owed, the evidence that decided it, and the turn that does it",
+            "description": "Each repository's routine upkeep, decided from evidence",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -327,7 +338,8 @@
         },
         {
             "name": "intentic.saldeo",
-            "description": "SaldeoSMART for the agent and the owner — match bank payments to open invoices, confirm, and have the agent mark them paid",
+            "description": "Match bank payments to open invoices in SaldeoSMART",
+            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -340,7 +352,8 @@
         },
         {
             "name": "intentic.workflows",
-            "description": "Workflows, designed graphs of agent sessions that each produce a declared output, and saved loop designs: design them, run them, watch the runs, and wire a release gate into CI",
+            "description": "Chain agent sessions into a workflow, run it and gate releases on it",
+            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -367,7 +380,8 @@
         },
         {
             "name": "intentic.prawo",
-            "description": "Polish acts from the Sejm's ELI API and court rulings from SAOS, as an agent CLI with citations and an offline cache",
+            "description": "Polish statutes and court rulings for your agent, with citations",
+            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -394,7 +408,9 @@
         },
         {
             "name": "intentic.e-urzad",
-            "description": "e-Urząd: EZD RP cases and documents, e-Doręczenia deliveries and proofs, and electronic-signature verification for Polish public offices, as an agent CLI, per-card MCP tools and a rail view",
+            "title": "e-Urząd",
+            "description": "Cases, e-deliveries and signature checks for Polish public offices",
+            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -421,7 +437,8 @@
         },
         {
             "name": "intentic.windows-apps",
-            "description": "Windows apps and games where there is no Windows underneath: Wine prefixes per app, Proton through umu-launcher, and a Windows VM with D3D11 on the host GPU",
+            "description": "Windows apps and games through Wine, Proton or a VM",
+            "category": "sandbox",
             "version": "0.1.0",
             "kind": "extension",
             "trust": "listed",
