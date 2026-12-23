@@ -4,10 +4,24 @@
         {
             "name": "intentic.acceptance",
             "description": "User stories, checked by agents clicking through your app",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
+            "securityReview": {
+                "sha": "d25628e27a8729e8593de8955d197298f0b050fc",
+                "url": "https://github.com/intentic/extension-acceptance.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-23T20:12:03.273Z",
+                "runId": "51427553984",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "51427553984"
+                }
+            },
+            "category": "work",
             "icon": "list-check",
             "source": {
                 "source": "github",
@@ -18,7 +32,6 @@
         {
             "name": "intentic.contact-sheet",
             "description": "See any folder of photos as a contact sheet",
-            "category": "workspace",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -36,6 +49,7 @@
                     "runId": "36944257631"
                 }
             },
+            "category": "workspace",
             "icon": "th-large",
             "source": {
                 "source": "github",
@@ -46,7 +60,6 @@
         {
             "name": "intentic.deployments",
             "description": "Container health, incidents and one-click deploys",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -64,6 +77,7 @@
                     "runId": "51151286548"
                 }
             },
+            "category": "work",
             "icon": "box",
             "source": {
                 "source": "github",
@@ -74,7 +88,6 @@
         {
             "name": "intentic.documentation",
             "description": "Docs for every repository, written by AI, reviewed by you",
-            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -92,6 +105,7 @@
                     "runId": "51203033183"
                 }
             },
+            "category": "knowledge",
             "icon": "question-circle",
             "source": {
                 "source": "github",
@@ -102,7 +116,6 @@
         {
             "name": "intentic.everyday-viewers",
             "description": "Open calendars, spreadsheets, GPS tracks, subtitles and fonts",
-            "category": "workspace",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -120,6 +133,7 @@
                     "runId": "36944269385"
                 }
             },
+            "category": "workspace",
             "icon": "file",
             "source": {
                 "source": "github",
@@ -157,7 +171,6 @@
         {
             "name": "intentic.feeds",
             "description": "Wake an automation when an RSS or Atom feed publishes",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -175,6 +188,7 @@
                     "runId": "36941144026"
                 }
             },
+            "category": "work",
             "icon": "wave-pulse",
             "source": {
                 "source": "github",
@@ -185,7 +199,6 @@
         {
             "name": "intentic.homelab",
             "description": "Home Assistant, Paperless-ngx, Jellyfin and Immich",
-            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -203,6 +216,7 @@
                     "runId": "36941152382"
                 }
             },
+            "category": "connections",
             "icon": "server",
             "source": {
                 "source": "github",
@@ -213,7 +227,6 @@
         {
             "name": "intentic.issues",
             "description": "An inbox for the bugs your users report",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -231,6 +244,7 @@
                     "runId": "51151325385"
                 }
             },
+            "category": "work",
             "icon": "exclamation-triangle",
             "source": {
                 "source": "github",
@@ -241,7 +255,6 @@
         {
             "name": "intentic.knowledge",
             "description": "Your notes as a graph you browse and agents query",
-            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -259,6 +272,7 @@
                     "runId": "51151341213"
                 }
             },
+            "category": "knowledge",
             "icon": "sitemap",
             "source": {
                 "source": "github",
@@ -269,7 +283,6 @@
         {
             "name": "intentic.logs",
             "description": "Terminal captures, run logs and the daemon's own log",
-            "category": "sandbox",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -287,6 +300,7 @@
                     "runId": "36941181166"
                 }
             },
+            "category": "sandbox",
             "icon": "file",
             "source": {
                 "source": "github",
@@ -297,7 +311,6 @@
         {
             "name": "intentic.maintenance",
             "description": "Each repository's routine upkeep, decided from evidence",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -315,6 +328,7 @@
                     "runId": "51203052981"
                 }
             },
+            "category": "work",
             "icon": "wrench",
             "source": {
                 "source": "github",
@@ -325,10 +339,10 @@
         {
             "name": "intentic.saldeo",
             "description": "Match bank payments to open invoices in SaldeoSMART",
-            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
+            "category": "connections",
             "icon": "credit-card",
             "source": {
                 "source": "github",
@@ -339,7 +353,6 @@
         {
             "name": "intentic.workflows",
             "description": "Chain agent sessions into a workflow, run it and gate releases on it",
-            "category": "work",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -357,6 +370,7 @@
                     "runId": "38872047008"
                 }
             },
+            "category": "work",
             "icon": "sitemap",
             "source": {
                 "source": "github",
@@ -367,7 +381,6 @@
         {
             "name": "intentic.prawo",
             "description": "Polish statutes and court rulings for your agent, with citations",
-            "category": "knowledge",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -385,6 +398,7 @@
                     "runId": "45406365511"
                 }
             },
+            "category": "knowledge",
             "icon": "book",
             "source": {
                 "source": "github",
@@ -394,9 +408,7 @@
         },
         {
             "name": "intentic.e-urzad",
-            "title": "e-Urząd",
             "description": "Cases, e-deliveries and signature checks for Polish public offices",
-            "category": "connections",
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
@@ -414,6 +426,7 @@
                     "runId": "45406352353"
                 }
             },
+            "category": "connections",
             "icon": "folder-open",
             "source": {
                 "source": "github",
@@ -424,10 +437,10 @@
         {
             "name": "intentic.windows-apps",
             "description": "Windows apps and games through Wine, Proton or a VM",
-            "category": "sandbox",
             "version": "0.1.0",
             "kind": "extension",
             "trust": "listed",
+            "category": "sandbox",
             "icon": "box",
             "source": {
                 "source": "github",
