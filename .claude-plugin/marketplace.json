@@ -408,6 +408,7 @@
         },
         {
             "name": "intentic.e-urzad",
+            "title": "e-Urząd",
             "description": "Cases, e-deliveries and signature checks for Polish public offices",
             "version": "1.0.0",
             "kind": "extension",
