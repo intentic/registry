@@ -231,17 +231,17 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "c43d3bdbc883f365dedda1c33ee4f6f146534428",
+                "sha": "4e681b12037715da544908b2970b1bd54ae3f266",
                 "url": "https://github.com/intentic/extension-issues.git",
                 "policy": "intentic-internal-deterministic-v1",
                 "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-24T04:40:17.359Z",
-                "runId": "51510907566",
+                "reviewedAt": "2026-12-24T19:00:30.863Z",
+                "runId": "51648623327",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "51510907566"
+                    "runId": "51648623327"
                 }
             },
             "category": "work",
@@ -249,7 +249,7 @@
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-issues",
-                "sha": "c43d3bdbc883f365dedda1c33ee4f6f146534428"
+                "sha": "4e681b12037715da544908b2970b1bd54ae3f266"
             }
         },
         {
