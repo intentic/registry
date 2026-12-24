@@ -1,12 +1,12 @@
 {
-    "scannedAt": "2026-12-23T09:59:15.677Z",
+    "scannedAt": "2026-12-24T10:23:13.748Z",
     "entries": [
         {
             "name": "intentic.acceptance",
             "stars": 0,
-            "pushedAt": "2026-12-22T19:22:04Z",
+            "pushedAt": "2026-12-23T18:04:22Z",
             "checks": {
-                "sha": "1d3778bcd4523d77ddbad3d43e9723fe1f1bc871",
+                "sha": "d25628e27a8729e8593de8955d197298f0b050fc",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.0.0"
@@ -26,9 +26,9 @@
         {
             "name": "intentic.deployments",
             "stars": 0,
-            "pushedAt": "2026-12-22T19:22:00Z",
+            "pushedAt": "2026-12-23T18:04:34Z",
             "checks": {
-                "sha": "b24dfab60a27f8d328da42292106b6d0c55ba966",
+                "sha": "df509f3c6c4644519c378b57e48118519fb2156d",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.53.0"
@@ -37,9 +37,9 @@
         {
             "name": "intentic.documentation",
             "stars": 0,
-            "pushedAt": "2026-12-22T21:25:22Z",
+            "pushedAt": "2026-12-24T01:00:20Z",
             "checks": {
-                "sha": "c4a5c31ec0db8e1b87a7a1eadf46c35d4ab0e448",
+                "sha": "e97d6665405bf78433da1c952ce8675af78d4595",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.0.0"
@@ -70,9 +70,9 @@
         {
             "name": "intentic.example",
             "stars": 1,
-            "pushedAt": "2026-12-22T19:21:58Z",
+            "pushedAt": "2026-12-23T18:04:31Z",
             "checks": {
-                "sha": "9642ab270743b851fceaf173290417a263be9810",
+                "sha": "e353b09a01e1f43fc92536d7ba5dbb4683817771",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.7.0"
@@ -103,9 +103,9 @@
         {
             "name": "intentic.issues",
             "stars": 0,
-            "pushedAt": "2026-12-22T19:22:02Z",
+            "pushedAt": "2026-12-24T01:00:31Z",
             "checks": {
-                "sha": "a124b85b07f1dbde6c234b56d23a9130536be9b7",
+                "sha": "c43d3bdbc883f365dedda1c33ee4f6f146534428",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.54.0"
@@ -114,12 +114,12 @@
         {
             "name": "intentic.knowledge",
             "stars": 0,
-            "pushedAt": "2026-12-22T19:22:08Z",
+            "pushedAt": "2026-12-23T22:03:01Z",
             "checks": {
-                "sha": "91c50b863bf18952bbc684731f36834268beb65f",
+                "sha": "184b3e0201a24a8feda6c9176138b258c995ebe5",
                 "manifest": "ok",
-                "bundle": "ok",
-                "engines": "^2.20.0"
+                "bundle": "none",
+                "engines": "^2.94.0"
             }
         },
         {
@@ -136,9 +136,9 @@
         {
             "name": "intentic.maintenance",
             "stars": 0,
-            "pushedAt": "2026-12-22T21:25:10Z",
+            "pushedAt": "2026-12-23T20:13:08Z",
             "checks": {
-                "sha": "bf508d493450f08e9b6be1c999e62567c37fbc4a",
+                "sha": "a4a940c090fb45c8ca8b7bd082a5ff59267f30ef",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.52.0"
@@ -158,7 +158,7 @@
         {
             "name": "intentic.saldeo",
             "stars": 1,
-            "pushedAt": "2026-12-20T14:36:32Z",
+            "pushedAt": "2026-12-23T18:04:28Z",
             "checks": {
                 "sha": "0ec5d0f167a099f2de4b8c1ba2bde069a69668a3",
                 "manifest": "ok",
