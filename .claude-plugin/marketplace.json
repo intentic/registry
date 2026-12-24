@@ -441,12 +441,26 @@
             "version": "0.1.0",
             "kind": "extension",
             "trust": "listed",
+            "securityReview": {
+                "sha": "044cbf62d3180da9688c8ed869962922bb0abf2c",
+                "url": "https://github.com/intentic/extension-windows-apps.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-24T21:47:27.153Z",
+                "runId": "51672648144",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "51672648144"
+                }
+            },
             "category": "sandbox",
             "icon": "box",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-windows-apps",
-                "sha": "63b313539d53804f12f7fee0f51bf0ac296b99c6"
+                "sha": "044cbf62d3180da9688c8ed869962922bb0abf2c"
             }
         }
     ]
