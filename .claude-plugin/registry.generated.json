@@ -1,15 +1,15 @@
 {
-    "scannedAt": "2026-12-24T10:23:13.748Z",
+    "scannedAt": "2026-12-25T10:32:20.491Z",
     "entries": [
         {
             "name": "intentic.acceptance",
             "stars": 0,
-            "pushedAt": "2026-12-23T18:04:22Z",
+            "pushedAt": "2026-12-24T13:53:12Z",
             "checks": {
-                "sha": "d25628e27a8729e8593de8955d197298f0b050fc",
+                "sha": "4df47ee28d2426b2a95d2dd4658cabee5a8b004b",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.0.0"
+                "engines": "^2.95.0"
             }
         },
         {
@@ -26,23 +26,23 @@
         {
             "name": "intentic.deployments",
             "stars": 0,
-            "pushedAt": "2026-12-23T18:04:34Z",
+            "pushedAt": "2026-12-25T01:15:09Z",
             "checks": {
-                "sha": "df509f3c6c4644519c378b57e48118519fb2156d",
+                "sha": "041c15c24b83d025c8aa38f3813c4016babd0ca4",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.53.0"
+                "engines": "^2.92.0"
             }
         },
         {
             "name": "intentic.documentation",
             "stars": 0,
-            "pushedAt": "2026-12-24T01:00:20Z",
+            "pushedAt": "2026-12-24T14:36:03Z",
             "checks": {
-                "sha": "e97d6665405bf78433da1c952ce8675af78d4595",
+                "sha": "036eb9bbac434b3db3c69b73ffe7860067ff164f",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.0.0"
+                "engines": "^2.77.0"
             }
         },
         {
@@ -70,12 +70,12 @@
         {
             "name": "intentic.example",
             "stars": 1,
-            "pushedAt": "2026-12-23T18:04:31Z",
+            "pushedAt": "2026-12-24T13:53:15Z",
             "checks": {
-                "sha": "e353b09a01e1f43fc92536d7ba5dbb4683817771",
+                "sha": "dee71598ebb3b1ada54a96cbdbf95a2a19c6bd94",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.7.0"
+                "engines": "^2.33.0"
             }
         },
         {
@@ -103,12 +103,12 @@
         {
             "name": "intentic.issues",
             "stars": 0,
-            "pushedAt": "2026-12-24T01:00:31Z",
+            "pushedAt": "2026-12-24T21:51:07Z",
             "checks": {
-                "sha": "c43d3bdbc883f365dedda1c33ee4f6f146534428",
+                "sha": "4d48805bb503c14d1535858bfe9975ecc334ae52",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.54.0"
+                "engines": "^2.92.0"
             }
         },
         {
@@ -136,9 +136,9 @@
         {
             "name": "intentic.maintenance",
             "stars": 0,
-            "pushedAt": "2026-12-23T20:13:08Z",
+            "pushedAt": "2026-12-24T13:53:22Z",
             "checks": {
-                "sha": "a4a940c090fb45c8ca8b7bd082a5ff59267f30ef",
+                "sha": "b02f9154e192d9033833690583c70199ce121674",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.52.0"
@@ -158,7 +158,7 @@
         {
             "name": "intentic.saldeo",
             "stars": 1,
-            "pushedAt": "2026-12-23T18:04:28Z",
+            "pushedAt": "2026-12-24T13:53:18Z",
             "checks": {
                 "sha": "0ec5d0f167a099f2de4b8c1ba2bde069a69668a3",
                 "manifest": "ok",
@@ -169,12 +169,12 @@
         {
             "name": "intentic.windows-apps",
             "stars": 0,
-            "pushedAt": "2026-12-08T12:31:34Z",
+            "pushedAt": "2026-12-24T21:45:18Z",
             "checks": {
-                "sha": "63b313539d53804f12f7fee0f51bf0ac296b99c6",
+                "sha": "044cbf62d3180da9688c8ed869962922bb0abf2c",
                 "manifest": "ok",
                 "bundle": "none",
-                "engines": "^2.0.0"
+                "engines": "^2.92.0"
             }
         },
         {
