@@ -309,34 +309,6 @@
             }
         },
         {
-            "name": "intentic.maintenance",
-            "description": "Each repository's routine upkeep, decided from evidence",
-            "version": "1.0.0",
-            "kind": "extension",
-            "trust": "listed",
-            "securityReview": {
-                "sha": "b02f9154e192d9033833690583c70199ce121674",
-                "url": "https://github.com/intentic/extension-maintenance.git",
-                "policy": "intentic-internal-deterministic-v1",
-                "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-24T19:00:43.929Z",
-                "runId": "51648636282",
-                "deterministic": {
-                    "policy": "intentic-extension-deterministic-v1",
-                    "scanner": "trivy",
-                    "version": "0.72.0",
-                    "runId": "51648636282"
-                }
-            },
-            "category": "work",
-            "icon": "wrench",
-            "source": {
-                "source": "github",
-                "repo": "intentic/extension-maintenance",
-                "sha": "b02f9154e192d9033833690583c70199ce121674"
-            }
-        },
-        {
             "name": "intentic.saldeo",
             "description": "Match bank payments to open invoices in SaldeoSMART",
             "version": "1.0.0",
