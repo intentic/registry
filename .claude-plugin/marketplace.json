@@ -328,6 +328,20 @@
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
+            "securityReview": {
+                "sha": "ea23b7796dce0f5ce1b49777a352df7a7aaad6eb",
+                "url": "https://github.com/intentic/extension-workflows.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-26T14:45:34.264Z",
+                "runId": "51963068009",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "51963068009"
+                }
+            },
             "category": "work",
             "icon": "sitemap",
             "source": {
