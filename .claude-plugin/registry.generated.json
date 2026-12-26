@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2026-12-25T10:32:20.491Z",
+    "scannedAt": "2026-12-26T09:58:34.748Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -169,7 +169,7 @@
         {
             "name": "intentic.windows-apps",
             "stars": 0,
-            "pushedAt": "2026-12-24T21:45:18Z",
+            "pushedAt": "2026-12-25T12:13:36Z",
             "checks": {
                 "sha": "044cbf62d3180da9688c8ed869962922bb0abf2c",
                 "manifest": "ok",
