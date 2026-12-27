@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2026-12-26T09:58:34.748Z",
+    "scannedAt": "2026-12-27T10:16:41.276Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -26,9 +26,9 @@
         {
             "name": "intentic.deployments",
             "stars": 0,
-            "pushedAt": "2026-12-25T01:15:09Z",
+            "pushedAt": "2026-12-26T23:36:00Z",
             "checks": {
-                "sha": "041c15c24b83d025c8aa38f3813c4016babd0ca4",
+                "sha": "b5ec565a75e993b48d049f9148a164650a6d62c9",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.92.0"
@@ -134,17 +134,6 @@
             }
         },
         {
-            "name": "intentic.maintenance",
-            "stars": 0,
-            "pushedAt": "2026-12-24T13:53:22Z",
-            "checks": {
-                "sha": "b02f9154e192d9033833690583c70199ce121674",
-                "manifest": "ok",
-                "bundle": "ok",
-                "engines": "^2.52.0"
-            }
-        },
-        {
             "name": "intentic.prawo",
             "stars": 0,
             "pushedAt": "2026-11-23T22:33:46Z",
@@ -169,7 +158,7 @@
         {
             "name": "intentic.windows-apps",
             "stars": 0,
-            "pushedAt": "2026-12-25T12:13:36Z",
+            "pushedAt": "2026-12-26T11:41:55Z",
             "checks": {
                 "sha": "044cbf62d3180da9688c8ed869962922bb0abf2c",
                 "manifest": "ok",
@@ -180,12 +169,12 @@
         {
             "name": "intentic.workflows",
             "stars": 0,
-            "pushedAt": "2026-10-15T21:30:14Z",
+            "pushedAt": "2026-12-26T14:43:27Z",
             "checks": {
-                "sha": "66d523def8cb5c54ecf85bc6f492bf0f1da56057",
+                "sha": "ea23b7796dce0f5ce1b49777a352df7a7aaad6eb",
                 "manifest": "ok",
                 "bundle": "ok",
-                "engines": "^2.28.0"
+                "engines": "^2.99.0"
             }
         }
     ]
