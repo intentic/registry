@@ -92,17 +92,17 @@
             "kind": "extension",
             "trust": "listed",
             "securityReview": {
-                "sha": "036eb9bbac434b3db3c69b73ffe7860067ff164f",
+                "sha": "24668cfd606715cc04fe44f62989985254a14343",
                 "url": "https://github.com/intentic/extension-documentation.git",
                 "policy": "intentic-internal-deterministic-v1",
                 "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-24T19:00:33.303Z",
-                "runId": "51648599447",
+                "reviewedAt": "2026-12-30T23:32:53.345Z",
+                "runId": "52862642114",
                 "deterministic": {
                     "policy": "intentic-extension-deterministic-v1",
                     "scanner": "trivy",
                     "version": "0.72.0",
-                    "runId": "51648599447"
+                    "runId": "52862642114"
                 }
             },
             "category": "knowledge",
@@ -110,7 +110,7 @@
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-documentation",
-                "sha": "036eb9bbac434b3db3c69b73ffe7860067ff164f"
+                "sha": "24668cfd606715cc04fe44f62989985254a14343"
             }
         },
         {
