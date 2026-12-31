@@ -437,12 +437,26 @@
         },
         {
             "name": "intentic.visitor-chat",
-            "kind": "extension",
-            "trust": "listed",
             "title": "Visitor chat",
             "description": "A chat widget for your website, answered by an agent",
-            "category": "work",
             "version": "1.1.0",
+            "kind": "extension",
+            "trust": "listed",
+            "securityReview": {
+                "sha": "cc94f1596b3d39e1a8bf10e59edc8c5fe2b54585",
+                "url": "https://github.com/intentic/extension-visitor-chat.git",
+                "policy": "intentic-internal-deterministic-v1",
+                "reviewer": "intentic-deterministic-only",
+                "reviewedAt": "2026-12-31T11:14:20.183Z",
+                "runId": "52954340536",
+                "deterministic": {
+                    "policy": "intentic-extension-deterministic-v1",
+                    "scanner": "trivy",
+                    "version": "0.72.0",
+                    "runId": "52954340536"
+                }
+            },
+            "category": "work",
             "icon": "globe",
             "source": {
                 "source": "github",
