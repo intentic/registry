@@ -434,6 +434,21 @@
                 "repo": "intentic/extension-windows-apps",
                 "sha": "4a7d8adc405e5a49ad97fef1acb03878fa9b8c4d"
             }
+        },
+        {
+            "name": "intentic.visitor-chat",
+            "kind": "extension",
+            "trust": "listed",
+            "title": "Visitor chat",
+            "description": "A chat widget for your website, answered by an agent",
+            "category": "work",
+            "version": "1.1.0",
+            "icon": "globe",
+            "source": {
+                "source": "github",
+                "repo": "intentic/extension-visitor-chat",
+                "sha": "cc94f1596b3d39e1a8bf10e59edc8c5fe2b54585"
+            }
         }
     ]
 }
