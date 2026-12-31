@@ -7,26 +7,12 @@
             "version": "1.0.0",
             "kind": "extension",
             "trust": "listed",
-            "securityReview": {
-                "sha": "0d6676a0951255b996edabe62c9e1293ca8a788f",
-                "url": "https://github.com/intentic/extension-acceptance.git",
-                "policy": "intentic-internal-deterministic-v1",
-                "reviewer": "intentic-deterministic-only",
-                "reviewedAt": "2026-12-30T23:32:55.463Z",
-                "runId": "52862619450",
-                "deterministic": {
-                    "policy": "intentic-extension-deterministic-v1",
-                    "scanner": "trivy",
-                    "version": "0.72.0",
-                    "runId": "52862619450"
-                }
-            },
             "category": "work",
             "icon": "list-check",
             "source": {
                 "source": "github",
                 "repo": "intentic/extension-acceptance",
-                "sha": "0d6676a0951255b996edabe62c9e1293ca8a788f"
+                "sha": "3e663a56638ed8dcb173b7bd91cbae6f830548c9"
             }
         },
         {
