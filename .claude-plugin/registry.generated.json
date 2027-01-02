@@ -1,5 +1,5 @@
 {
-    "scannedAt": "2027-01-01T11:04:22.305Z",
+    "scannedAt": "2027-01-02T10:23:06.741Z",
     "entries": [
         {
             "name": "intentic.acceptance",
@@ -26,9 +26,9 @@
         {
             "name": "intentic.deployments",
             "stars": 0,
-            "pushedAt": "2026-12-31T16:56:11Z",
+            "pushedAt": "2027-01-01T15:09:52Z",
             "checks": {
-                "sha": "9ca58529d61a0cc72ef152ad7a88838ae27869e1",
+                "sha": "653f184b0bf09246f3dcf3cb269c6949ce289a0d",
                 "manifest": "ok",
                 "bundle": "ok",
                 "engines": "^2.101.0"
@@ -169,7 +169,7 @@
         {
             "name": "intentic.windows-apps",
             "stars": 0,
-            "pushedAt": "2026-12-30T12:50:47Z",
+            "pushedAt": "2027-01-01T13:39:52Z",
             "checks": {
                 "sha": "4a7d8adc405e5a49ad97fef1acb03878fa9b8c4d",
                 "manifest": "ok",
